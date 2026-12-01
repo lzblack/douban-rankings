@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-01T10:38:39.638Z",
-  "overall": "ok",
+  "generatedAt": "2026-12-01T20:57:28.418Z",
+  "overall": "degraded",
   "sources": [
     {
       "id": "imdb-top250",
-      "itemCount": 249,
-      "itemCountDelta": 0,
+      "itemCount": 248,
+      "itemCountDelta": -1,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-11-01T10:36:55.059Z",
+      "lastSuccessAt": "2026-12-01T20:55:40.371Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "stale": false
@@ -19,7 +19,7 @@
       "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-11-01T10:37:19.867Z",
+      "lastSuccessAt": "2026-12-01T20:55:59.960Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "stale": false
@@ -27,9 +27,9 @@
     {
       "id": "criterion",
       "itemCount": 1198,
-      "itemCountDelta": 3,
-      "message": null,
-      "status": "ok",
+      "itemCountDelta": 0,
+      "message": "criterion: /home/runner/work/douban-rankings/douban-rankings/config/criterion-snapshot.json not found (generate it with: pnpm run fetch:criterion-snapshot; until then the published items are carried forward).",
+      "status": "skipped",
       "lastSuccessAt": "2026-11-01T10:37:44.976Z",
       "lastFailureAt": "2026-04-18T23:36:48.793Z",
       "consecutiveFailures": 0,
@@ -37,13 +37,13 @@
     },
     {
       "id": "afi-top100",
-      "itemCount": 100,
-      "itemCountDelta": 0,
-      "message": null,
-      "status": "ok",
+      "itemCount": 0,
+      "itemCountDelta": -100,
+      "message": "afi-top100: HTTP 429",
+      "status": "failed",
       "lastSuccessAt": "2026-11-01T10:37:46.206Z",
-      "lastFailureAt": null,
-      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-12-01T20:56:25.930Z",
+      "consecutiveFailures": 1,
       "stale": false
     },
     {
@@ -63,7 +63,7 @@
       "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-11-01T10:37:46.556Z",
+      "lastSuccessAt": "2026-12-01T20:56:40.970Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "stale": false
@@ -71,10 +71,10 @@
     {
       "id": "tspdt-1000",
       "itemCount": 992,
-      "itemCountDelta": 1,
+      "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-11-01T10:37:54.268Z",
+      "lastSuccessAt": "2026-12-01T20:56:45.341Z",
       "lastFailureAt": "2026-04-19T01:20:56.085Z",
       "consecutiveFailures": 0,
       "stale": false
@@ -82,10 +82,10 @@
     {
       "id": "bangumi-top250",
       "itemCount": 188,
-      "itemCountDelta": -1,
+      "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-11-01T10:38:39.635Z",
+      "lastSuccessAt": "2026-12-01T20:57:28.412Z",
       "lastFailureAt": "2026-04-19T01:20:56.085Z",
       "consecutiveFailures": 0,
       "stale": false
@@ -96,7 +96,7 @@
       "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-11-01T10:38:39.637Z",
+      "lastSuccessAt": "2026-12-01T20:57:28.417Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "stale": false
