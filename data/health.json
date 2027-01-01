@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T20:57:28.418Z",
+  "generatedAt": "2027-01-01T11:13:36.821Z",
   "overall": "degraded",
   "sources": [
     {
       "id": "imdb-top250",
-      "itemCount": 248,
-      "itemCountDelta": -1,
+      "itemCount": 249,
+      "itemCountDelta": 1,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T20:55:40.371Z",
+      "lastSuccessAt": "2027-01-01T11:11:53.162Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "stale": false
@@ -19,18 +19,18 @@
       "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T20:55:59.960Z",
+      "lastSuccessAt": "2027-01-01T11:12:12.532Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "stale": false
     },
     {
       "id": "criterion",
-      "itemCount": 1198,
-      "itemCountDelta": 0,
-      "message": "criterion: /home/runner/work/douban-rankings/douban-rankings/config/criterion-snapshot.json not found (generate it with: pnpm run fetch:criterion-snapshot; until then the published items are carried forward).",
-      "status": "skipped",
-      "lastSuccessAt": "2026-11-01T10:37:44.976Z",
+      "itemCount": 1208,
+      "itemCountDelta": 10,
+      "message": null,
+      "status": "ok",
+      "lastSuccessAt": "2027-01-01T11:12:36.555Z",
       "lastFailureAt": "2026-04-18T23:36:48.793Z",
       "consecutiveFailures": 0,
       "stale": false
@@ -38,12 +38,12 @@
     {
       "id": "afi-top100",
       "itemCount": 0,
-      "itemCountDelta": -100,
+      "itemCountDelta": 0,
       "message": "afi-top100: HTTP 429",
       "status": "failed",
       "lastSuccessAt": "2026-11-01T10:37:46.206Z",
-      "lastFailureAt": "2026-12-01T20:56:25.930Z",
-      "consecutiveFailures": 1,
+      "lastFailureAt": "2027-01-01T11:12:37.500Z",
+      "consecutiveFailures": 2,
       "stale": false
     },
     {
@@ -63,18 +63,18 @@
       "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T20:56:40.970Z",
+      "lastSuccessAt": "2027-01-01T11:12:52.583Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "stale": false
     },
     {
       "id": "tspdt-1000",
-      "itemCount": 992,
-      "itemCountDelta": 0,
+      "itemCount": 993,
+      "itemCountDelta": 1,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T20:56:45.341Z",
+      "lastSuccessAt": "2027-01-01T11:12:58.332Z",
       "lastFailureAt": "2026-04-19T01:20:56.085Z",
       "consecutiveFailures": 0,
       "stale": false
@@ -85,7 +85,7 @@
       "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T20:57:28.412Z",
+      "lastSuccessAt": "2027-01-01T11:13:36.819Z",
       "lastFailureAt": "2026-04-19T01:20:56.085Z",
       "consecutiveFailures": 0,
       "stale": false
@@ -96,7 +96,7 @@
       "itemCountDelta": 0,
       "message": null,
       "status": "ok",
-      "lastSuccessAt": "2026-12-01T20:57:28.417Z",
+      "lastSuccessAt": "2027-01-01T11:13:36.820Z",
       "lastFailureAt": null,
       "consecutiveFailures": 0,
       "stale": false
